@@ -1,0 +1,24 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="12" x2="82" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF0C7"/>
+      <stop offset="1" stop-color="#C97A2C"/>
+    </linearGradient>
+    <linearGradient id="crest" x1="24" y1="70" x2="72" y2="84" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF4D1"/>
+      <stop offset="1" stop-color="#E5A14D"/>
+    </linearGradient>
+  </defs>
+  <circle cx="48" cy="48" r="42" fill="url(#bg)"/>
+  <path d="M29 65C32.4 43.9 40.3 28 48 28C55.7 28 63.6 43.9 67 65C60.3 69.1 54.2 71 48 71C41.8 71 35.7 69.1 29 65Z" fill="#FFF7EA"/>
+  <path d="M36 35L48 22L60 35L55 40L48 34L41 40L36 35Z" fill="#9A571B"/>
+  <path d="M39 43C41.2 40.6 44.1 39.4 48 39.4C51.9 39.4 54.8 40.6 57 43" stroke="#C9832B" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="40" cy="49" rx="4" ry="6" fill="#1E1918"/>
+  <ellipse cx="56" cy="49" rx="4" ry="6" fill="#1E1918"/>
+  <circle cx="41.2" cy="47.2" r="1.6" fill="#FFF7EA"/>
+  <circle cx="57.2" cy="47.2" r="1.6" fill="#FFF7EA"/>
+  <path d="M48 56L44.5 60.5H51.5L48 56Z" fill="#D58A54"/>
+  <path d="M42 63C44.5 65.5 46.6 66.8 48 66.8C49.4 66.8 51.5 65.5 54 63" stroke="#B86B2F" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M28 71H68L62 82H34L28 71Z" fill="url(#crest)"/>
+  <text x="48" y="80" text-anchor="middle" font-size="12" font-weight="700" fill="#5A2B10" font-family="'Trebuchet MS', 'Microsoft YaHei', sans-serif">LARK</text>
+</svg>

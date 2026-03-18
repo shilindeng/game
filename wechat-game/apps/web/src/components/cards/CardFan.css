@@ -1,0 +1,125 @@
+.wg-card-fan {
+  position: relative;
+  height: 190px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  transform: translateY(6px);
+  touch-action: pan-y pinch-zoom;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+  overscroll-behavior: contain;
+}
+
+.wg-card-fan.is-dragging {
+  touch-action: none;
+}
+
+.wg-card-fan.is-row {
+  height: 164px;
+  justify-content: flex-start;
+  align-items: center;
+  transform: none;
+  padding-inline: clamp(10px, 2vw, 24px);
+}
+
+.wg-card-fan-item {
+  --fan-hover-lift: 8px;
+  --fan-selected-lift: 16px;
+  position: absolute;
+  transform:
+    translateX(var(--fan-x))
+    translateY(calc(var(--fan-y) + var(--fan-depth)))
+    rotate(var(--fan-angle))
+    scale(var(--fan-scale, 1));
+  transform-origin: center bottom;
+  z-index: var(--fan-z);
+  transition:
+    transform 240ms cubic-bezier(0.2, 0.82, 0.32, 1),
+    filter 220ms cubic-bezier(0.2, 0.82, 0.32, 1);
+}
+
+.wg-card-fan.is-row .wg-card-fan-item {
+  transform-origin: center center;
+}
+
+.wg-card-fan.is-dragging .wg-card-fan-item {
+  transition-duration: 120ms;
+}
+
+.wg-card-fan-item:hover {
+  transform:
+    translateX(var(--fan-x))
+    translateY(calc(var(--fan-y) + var(--fan-depth) - var(--fan-hover-lift)))
+    rotate(var(--fan-angle))
+    scale(var(--fan-scale, 1));
+  filter: drop-shadow(0 8px 18px rgb(15 12 6 / 24%));
+}
+
+.wg-card-fan-item.is-selected {
+  transform:
+    translateX(var(--fan-x))
+    translateY(calc(var(--fan-y) + var(--fan-depth) - var(--fan-selected-lift)))
+    rotate(var(--fan-angle))
+    scale(var(--fan-scale, 1));
+  filter: drop-shadow(0 12px 26px rgb(255 205 112 / 30%));
+}
+
+.wg-card-fan-item.is-selected .wg-card-face {
+  animation: wg-selected-card-tilt 260ms cubic-bezier(0.24, 0.9, 0.2, 1) both;
+}
+
+@keyframes wg-selected-card-tilt {
+  0% {
+    transform: rotate(0deg) scale(0.97);
+  }
+  70% {
+    transform: rotate(-0.7deg) scale(1.03);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wg-card-fan-item,
+  .wg-card-fan-item:hover,
+  .wg-card-fan-item.is-selected,
+  .wg-card-fan-item.is-selected .wg-card-face {
+    animation: none !important;
+    transition: none !important;
+    filter: none;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .wg-card-fan.is-row {
+    height: 172px;
+    padding-inline: 12px;
+  }
+
+  .wg-card-fan-item {
+    --fan-hover-lift: 0px;
+    --fan-selected-lift: 12px;
+  }
+
+  .wg-card-fan-item:hover {
+    filter: none;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 560px) {
+  .wg-card-fan {
+    height: 136px;
+    transform: translateY(2px);
+  }
+
+  .wg-card-fan.is-row {
+    height: 126px;
+  }
+
+  .wg-card-fan-item {
+    --fan-selected-lift: 10px;
+  }
+}
