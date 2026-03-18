@@ -1,0 +1,26 @@
+{
+  "name": "wechat-game",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cartoon 3-player 510K card game monorepo",
+  "packageManager": "npm@11.6.2",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @wechat-game/game-core && npm run build --workspace @wechat-game/protocol && npm run build --workspace @wechat-game/server && npm run build --workspace @wechat-game/web",
+    "dev:web": "npm run dev --workspace @wechat-game/web",
+    "dev:server": "npm run dev --workspace @wechat-game/server",
+    "e2e": "node scripts/e2e-smoke.mjs",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspace @wechat-game/game-core && npm run typecheck --workspace @wechat-game/protocol && npm run typecheck --workspace @wechat-game/server && npm run typecheck --workspace @wechat-game/web"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.1",
+    "playwright": "^1.58.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
