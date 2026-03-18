@@ -1,0 +1,38 @@
+:root {
+  --font-display: "ZCOOL XiaoWei", "STKaiti", "KaiTi", serif;
+  --font-body: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+
+  --table-felt-1: #2d8d66;
+  --table-felt-2: #235e4c;
+  --table-felt-3: #183e34;
+  --table-felt-1: oklch(0.52 0.1 155);
+  --table-felt-2: oklch(0.37 0.09 162);
+  --table-felt-3: oklch(0.3 0.08 170);
+
+  --wood-1: #98704d;
+  --wood-2: #6d4a30;
+  --gold-1: #e5c56f;
+  --gold-2: #c99f50;
+  --jade-1: #6ac89c;
+  --danger-1: #cf6b54;
+  --blue-1: #5f84d7;
+  --wood-1: oklch(0.58 0.08 65);
+  --wood-2: oklch(0.44 0.08 61);
+  --gold-1: oklch(0.84 0.13 90);
+  --gold-2: oklch(0.72 0.1 85);
+  --jade-1: oklch(0.73 0.14 150);
+  --danger-1: oklch(0.62 0.2 24);
+  --blue-1: oklch(0.61 0.14 250);
+
+  --surface-soft: color-mix(in oklch, var(--table-felt-1), white 10%);
+  --surface-deep: color-mix(in oklch, var(--table-felt-3), black 12%);
+  --ink-strong: oklch(0.95 0.01 100);
+  --ink-soft: oklch(0.86 0.02 100);
+
+  --radius-s: 12px;
+  --radius-m: 18px;
+  --radius-l: 26px;
+
+  --shadow-gold: 0 12px 32px color-mix(in oklch, var(--gold-1), transparent 74%);
+  --shadow-soft: 0 10px 26px rgba(18, 22, 18, 0.32);
+}
