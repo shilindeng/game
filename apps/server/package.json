@@ -15,7 +15,7 @@
     "@fastify/cors": "^10.1.0",
     "@wechat-game/game-core": "file:../../packages/game-core",
     "@wechat-game/protocol": "file:../../packages/protocol",
-    "fastify": "^5.3.3",
+    "fastify": "^5.8.3",
     "socket.io": "^4.8.1"
   },
   "devDependencies": {
